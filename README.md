@@ -18,7 +18,7 @@
 
 ## 👩‍💼 About me
 
-I'm an **accountant** (B.S. in Accounting, Unicesumar) working as a **Semi-Senior Auditor at EY**. I'm the first in my family to earn a college degree, and that journey drives me to grow in my career every day.
+I'm an **accountant** (B.S. in Accounting, Unicesumar) working as a **Semi-Senior Auditor at EY**.
 
 On this profile, I share projects that combine **financial statement auditing** and **data analysis**, focused on automating tests, supporting risk assessment, and making audit evidence clearer and more traceable.
 
