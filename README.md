@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://https://www.linkedin.com/in/karolaine-d-294a4a228">
+  <a href="https://www.linkedin.com/in/karolaine-d-294a4a228">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto: karolaine1999costa@gmail.com">
+  <a href="mailto:karolaine1999costa@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
@@ -18,7 +18,7 @@
 
 ## 👩‍💼 About me
 
-I'm an **accountant** (B.S. in Accounting, Unicesumar) working as a **Semi-Senior Auditor at EY**.
+I'm an **accountant** (B.S. in Accounting, Unicesumar) working as a **Semi-Senior Auditor at EY**. I'm the first in my family to earn a college degree, and that journey drives me to grow in my career every day.
 
 On this profile, I share projects that combine **financial statement auditing** and **data analysis**, focused on automating tests, supporting risk assessment, and making audit evidence clearer and more traceable.
 
@@ -57,13 +57,6 @@ On this profile, I share projects that combine **financial statement auditing** 
 ## 📚 Areas of Interest
 
 `External audit` · `Accounting standards (IFRS)` · `Internal controls` · `Compliance` · `Tax Reform (IBS/CBS)` · `Data analysis`
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=default&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true" height="150" />
-</p>
 
 ---
 
